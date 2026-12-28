@@ -22,7 +22,7 @@ jobs:
       - name: Extract Remotion project
         run: |
           mkdir app
-          unzip backwards-world-remotion.zip -d app
+          unzip -o roblox-backwards-world-remotion.zip -d app
 
       - name: Install dependencies
         working-directory: app
